@@ -20,17 +20,17 @@
 
 ### ⏳ Now
 
-- 🎤 Presenting our ICCAS 2026 paper in an **oral session** (Oct 28, 2026)
-- 🏭 Team WIC at KETI's **2026 Robot Manufacturing-Process Competition** (selected): a GR00T VLA teacher distilled into a lightweight student policy for bin-picking assembly on a Rainbow RB10
+- 🏆 **2nd place · Excellence Award** at KETI's **2026 Robot Manufacturing-Process Competition** (Nov 10, 2026) with Team WIC: vision-based bin-picking assembly on a Rainbow RB10
+- 🎤 Presented our ICCAS 2026 paper in an **oral session** (Oct 28, 2026)
 
 ---
 
 ## 📝 Research & Publications
 
 - **Enhancing Visuomotor Manipulation Control with a Predictive-Dynamics-Aware World-Model-Conditioned Diffusion Policy**
-  - **Sangho An†**, Geunha Kim†, Jun Moon* (†equal contribution) · *ICCAS 2026*, accepted for oral presentation
+  - **Sangho An†**, Geunha Kim†, Jun Moon* (†equal contribution) · *ICCAS 2026*, oral presentation (Oct 28, 2026)
   - Conditioned Diffusion Policy on a lightweight GRU world-model latent: real-robot pick-and-place success **45.0% → 72.5%** on a Franka Panda, with no extra training data
-  - [🌐 Project page](https://www.ansangho.com/projects/world-model-diffusion-policy) \| [📺 Experiment video](https://www.youtube.com/watch?v=dVcs-mAfopQ)
+  - [📄 Paper (PDF)](https://www.ansangho.com/papers/ICCAS2026_WM-DP_paper.pdf) \| [🌐 Project page](https://www.ansangho.com/projects/world-model-diffusion-policy) \| [📺 Experiment video](https://www.youtube.com/watch?v=dVcs-mAfopQ)
 
 ---
 
@@ -38,11 +38,12 @@
 
 ### 🤖 Robotics & Control
 
-- **GR00T VLA Teacher–Student Policy for Bin-Picking Assembly** *(in progress)*
-  - KETI 2026 Robot Manufacturing-Process Competition: pick randomly piled peg-in-hole parts and insert them into a fixture.
-  - Proposed the GR00T teacher–student architecture; responsible for training, code verification, and data collection.
-  - `NVIDIA GR00T` `Isaac Sim` `Isaac Lab` `Rainbow RB10` `RealSense D415`
-  - [🌐 Project page](https://www.ansangho.com/projects/robot-manufacturing-competition)
+- **Vision-Based Bin-Picking Assembly on a Rainbow RB10**
+  - 🏆 2nd place · Excellence Award, KETI 2026 Robot Manufacturing-Process Competition (3-person lab team, the only undergraduate)
+  - Pick three kinds of randomly placed parts from a bin and insert them into matching guides. A GR00T VLA design I proposed proved too slow, so we built a modular pipeline: YOLO26 segmentation → calibrated geometric pose → force-controlled grasping through the official SDK.
+  - Fine-tuned on real RealSense D415 images to overcome the camera's color shift: **144/144** held-out targets detected with 0 false positives (mask mAP 43.9% → 91.9%).
+  - `YOLO26` `RealSense D415` `Rainbow RB10` `MuJoCo` `Python` `Docker`
+  - [🌐 Project page](https://www.ansangho.com/projects/robot-manufacturing-competition) \| [💻 GitHub](https://github.com/JinMinChan/WIC-KETI/tree/wic_real_latest)
 
 - **MACS: Magnetic AGV Contactless-charging System**
   - 🏆 2nd of 13 teams, Energy Up! 2026 · 🏆 President of KEEA Award (4th of 35), 2026 KIPE IE Competition
