@@ -1,6 +1,6 @@
 # Hi there, I'm Sangho An 👋
 
-> **Undergraduate Researcher in Robot Learning** · Electrical Engineering @ Hanyang University
+> **Robot Solutions Researcher @ LG Electronics** · Electrical Engineering @ Hanyang University
 > 
 > *Start Fearlessly. Build Steadily. Finish Fully.*
 
@@ -15,11 +15,13 @@
 ## 📌 About Me
 
 - 🎓 **Education**: B.S. in Electrical Engineering, Hanyang University (expected Feb 2027) · GPA 4.32/4.5 · cumulative rank 2/75
-- 🔬 **Affiliation**: Undergraduate Researcher @ **COLAB** (Control & Optimization Lab)
+- 💼 **Work**: Robot Solutions Researcher @ **LG Electronics** Production engineering Research Institute (PRI), Magok, Seoul (from Dec 21, 2026)
+- 🔬 **Research**: Undergraduate Researcher @ **COLAB** (Control & Optimization Lab), Hanyang University
 - 🔭 **Research Focus**: Policy learning for robotic manipulation: Diffusion Policy, World Models, VLA, Imitation & Reinforcement Learning
 
 ### ⏳ Now
 
+- 💼 Joining **LG Electronics' Production engineering Research Institute (PRI)** as a robot solutions researcher (Dec 21, 2026)
 - 🏆 **2nd place · Excellence Award** at KETI's **2026 Robot Manufacturing-Process Competition** (Nov 10, 2026) with Team WIC: vision-based bin-picking assembly on a Rainbow RB10
 - 🎤 Presented our ICCAS 2026 paper in an **oral session** (Oct 28, 2026)
 
