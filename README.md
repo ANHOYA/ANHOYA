@@ -16,7 +16,7 @@
 
 - 🎓 **Education**: B.S. in Electrical Engineering, Hanyang University (expected Feb 2027) · GPA 4.32/4.5 · cumulative rank 2/75
 - 💼 **Work**: Robot Solutions Researcher @ **LG Electronics** Production engineering Research Institute (PRI), Magok, Seoul (from Dec 21, 2026)
-- 🔬 **Research**: Undergraduate Researcher @ **COLAB** (Control & Optimization Lab), Hanyang University
+- 🔬 **Research**: Undergraduate Researcher @ **COLAB** (Control & Optimization Lab), Hanyang University (Jan–Dec 2026)
 - 🔭 **Research Focus**: Policy learning for robotic manipulation: Diffusion Policy, World Models, VLA, Imitation & Reinforcement Learning
 
 ### ⏳ Now
