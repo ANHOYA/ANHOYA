@@ -5,7 +5,11 @@ Electrical Engineering @ Hanyang University (B.S. expected Feb 2027)
 
 I work on robot learning for manipulation: Diffusion Policy, world models, VLA, and imitation & reinforcement learning, validated on real robot arms.
 
-[Website](https://www.ansangho.com) · [LinkedIn](https://www.linkedin.com/in/ansangho/) · [Blog](https://eigenroom.com/blog) · [Tistory](https://anhoya-lab.tistory.com/) · [Email](mailto:parallel.ahn@gmail.com)
+[![Website](https://img.shields.io/badge/Website-ansangho.com-0E4A84?style=flat-square&logo=googlechrome&logoColor=white)](https://www.ansangho.com)
+[![Blog](https://img.shields.io/badge/Blog-eigenroom.com%2Fblog-174A8B?style=flat-square)](https://eigenroom.com/blog)
+[![Tistory](https://img.shields.io/badge/Tistory-anhoya--lab-orange?style=flat-square&logo=tistory)](https://anhoya-lab.tistory.com/)
+[![Email](https://img.shields.io/badge/Email-parallel.ahn%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:parallel.ahn@gmail.com)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-ansangho-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ansangho/) -->
 
 ### Highlights
 
